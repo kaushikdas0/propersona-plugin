@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "propersona": {
+      "type": "http",
+      "url": "https://mypropersona.com/api/mcp"
+    }
+  }
+}
