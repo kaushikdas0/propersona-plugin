@@ -1,7 +1,7 @@
 {
   "name": "propersona",
   "displayName": "ProPersona",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lets Claude read your own ProPersona profile, stories, what your agent knows and your CV, read only, after you sign in and allow it.",
   "author": {
     "name": "Dastrix",
