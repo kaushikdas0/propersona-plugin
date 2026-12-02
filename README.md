@@ -1,6 +1,6 @@
 # ProPersona for Claude
 
-ProPersona lets you tell an AI agent your career stories once, then reuse them anywhere. This plugin connects Claude to your own ProPersona account so Claude can read your profile, the stories you told your agent, what your agent knows about you, and your CV.
+ProPersona lets you teach an AI agent about yourself once (your work, your real stories, how you think and sound, and your CV), then reuse it anywhere. This plugin connects Claude to your own ProPersona account so Claude can read your profile, the stories you told your agent, what your agent knows about you, and your CV.
 
 Access is read only. Claude cannot change anything in your account. The first time you use it, Claude opens a ProPersona page where you sign in with your ProPersona account and tap Allow. Claude only ever sees your own data.
 

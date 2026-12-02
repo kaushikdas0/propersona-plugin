@@ -1,6 +1,6 @@
 ---
 name: use-my-propersona
-description: Use when the person asks about their own career story, profile, CV or what their ProPersona agent knows about them.
+description: Use when the person refers to their ProPersona or to themselves, for example "my agent", "my ProPersona", "my stories", "my career story", "my background", "my CV", "what do you know about me", "write it in my voice" or "sound like me".
 ---
 
 # Using your ProPersona data
