@@ -1,7 +1,7 @@
 {
   "name": "propersona",
   "displayName": "ProPersona",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lets Claude read your own ProPersona profile, stories, what your agent knows and your CV, read only, after you sign in and allow it.",
   "author": {
     "name": "Dastrix",
@@ -9,6 +9,15 @@
   },
   "homepage": "https://mypropersona.com",
   "privacyPolicyUrl": "https://mypropersona.com/privacy",
+  "icon": ".claude-plugin/icon.png",
   "license": "MIT",
-  "keywords": ["career", "profile", "interview", "cv", "writing", "voice", "stories"]
+  "keywords": [
+    "career",
+    "profile",
+    "interview",
+    "cv",
+    "writing",
+    "voice",
+    "stories"
+  ]
 }

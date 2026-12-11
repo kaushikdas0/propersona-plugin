@@ -4,6 +4,10 @@ ProPersona lets you teach an AI agent about yourself once (your work, your real 
 
 Access is read only. Claude cannot change anything in your account. The first time you use it, Claude opens a ProPersona page where you sign in with your ProPersona account and tap Allow. Claude only ever sees your own data.
 
+## Install
+
+In Claude, open the plugin directory, find ProPersona and add it. You need a ProPersona account with an agent set up in the app.
+
 ## Connect and disconnect
 
 - Connect: add the plugin in Claude, then sign in and tap Allow when asked.
